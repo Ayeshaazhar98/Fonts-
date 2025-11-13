@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Hand+Pre:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap');
+
+h1 {
+    color: blue;
+    text-decoration: underline;
+}
+
+.first-para {
+    font-family: "DynaPuff", system-ui;
+}
+
+.second-para {
+    font-family: "Edu NSW ACT Hand Pre", cursive;
+}
+
+.third-para {
+    text-shadow: grey 2px 2px 2px;
+}
